@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Me contacter - Harian YAMOBALA</title>
+</head>
+
+<body>
+    <header>
+        <nav aria-label="Navigation principale">
+            <a class="brand" href="index.html">Harian YAMOBALA</a>
+            <div class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="loisirs.html">Mes loisirs</a>
+                <a href="contact.html" aria-current="page">Me contacter</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Me contacter</h1>
+        <p>Brazzaville, République du Congo</p>
+        <p>Téléphone : <a href="tel:+242069201456">06 920 14 56</a></p>
+        <p>Courriel : <a href="mailto:adonaiyamo@gmail.com">adonaiyamo@gmail.com</a></p>
+
+        <h2 class="yellow-band">Écrivez-moi</h2>
+        <form action="mailto:adonaiyamo@gmail.com" method="post" enctype="text/plain">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" required>
+
+            <label for="courriel">Votre courriel</label>
+            <input id="courriel" name="courriel" type="email" required>
+
+            <label for="objet">Objet</label>
+            <select name="objet" id="objet">
+                <option>Proposition de stage</option>
+                <option>Projet web</option>
+                <option>Autre</option>
+            </select>
+
+            <label for="message">Votre message</label>
+            <textarea name="message" id="message" rows="5" maxlength="500" required></textarea>
+
+            <label class="checkbox-label"><input type="checkbox" name="copie"> Recevoir une copie</label>
+            <button type="submit">Envoyer</button>
+        </form>
+        <p><a class="back-link" href="index.html">&larr; Retour à l'accueil</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Harian YAMOBALA</p>
+    </footer>
+</body>
+</html>
